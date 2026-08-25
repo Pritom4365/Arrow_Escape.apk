@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Escape",
+  "description": "A delightful procedural arrow puzzle game to tap away arrows, clear the board, and train your brain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

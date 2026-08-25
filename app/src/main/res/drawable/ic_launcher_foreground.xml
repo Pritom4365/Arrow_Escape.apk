@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Arrow 1: Cyan arrow pointing right -->
+    <path
+        android:pathData="M34,44 L70,44"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M66,37 L78,44 L66,51 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- Arrow 2: White L-shape arrow pointing up -->
+    <path
+        android:pathData="M44,74 L44,36"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M37,40 L44,28 L51,40 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Arrow 3: White bend arrow pointing down -->
+    <path
+        android:pathData="M64,56 L64,72"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M57,68 L64,80 L71,68 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Arrow 4: White bend arrow pointing left -->
+    <path
+        android:pathData="M64,56 L54,56"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
